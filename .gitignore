@@ -1,0 +1,25 @@
+# Build files
+build/
+*.o
+
+# Executable
+social_network
+
+# Results (auto-generated visualizations and tables)
+results/
+
+# Temporary / system files
+*.swp
+*.swo
+.DS_Store
+
+# Python notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+results/
+*.png
+*.dot
+*.csv
